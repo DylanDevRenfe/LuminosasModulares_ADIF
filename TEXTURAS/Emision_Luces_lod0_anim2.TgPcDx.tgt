@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cBuildTarget xmlns:d="http://www.kuju.com/TnT/2003/Delta" d:version="1.0" d:id="1">
+	<ToolFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ConvertToTg.exe</Filename>
+			<Time d:type="cDeltaString">Thursday, August 14, 2025 16:56:41</Time>
+			<IntTime d:type="sUInt64">133996570016040032</IntTime>
+		</cFileVersionID>
+	</ToolFileVersionID>
+	<TargetFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">DylanRW\Luminosas\TEXTURAS\Emision_Luces_lod0_anim2.TgPcDx</Filename>
+			<Time d:type="cDeltaString">Wednesday, July 22, 2026 14:12:02</Time>
+			<IntTime d:type="sUInt64">134291959223594778</IntTime>
+		</cFileVersionID>
+	</TargetFileVersionID>
+	<SourceFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">TEXTURAS\Emision_Luces_lod0_anim2.dds</Filename>
+			<Time d:type="cDeltaString">Saturday, July 18, 2026 18:20:54</Time>
+			<IntTime d:type="sUInt64">134288652543988869</IntTime>
+		</cFileVersionID>
+	</SourceFileVersionID>
+</cBuildTarget>

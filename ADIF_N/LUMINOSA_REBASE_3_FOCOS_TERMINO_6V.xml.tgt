@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cBuildTarget xmlns:d="http://www.kuju.com/TnT/2003/Delta" d:version="1.0" d:id="1">
+	<ToolFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">BlueprintEditor2.exe</Filename>
+			<Time d:type="cDeltaString">Wednesday, May 22, 2024 00:56:03</Time>
+			<IntTime d:type="sUInt64">133608057635838682</IntTime>
+		</cFileVersionID>
+	</ToolFileVersionID>
+	<TargetFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">DylanRW\Luminosas\ADIF_N\LUMINOSA_REBASE_3_FOCOS_TERMINO_6V.xml</Filename>
+			<Time d:type="cDeltaString">Wednesday, July 22, 2026 15:21:10</Time>
+			<IntTime d:type="sUInt64">134292000700057515</IntTime>
+		</cFileVersionID>
+	</TargetFileVersionID>
+	<SourceFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ADIF_N\LUMINOSA_REBASE_3_FOCOS_TERMINO_6V.xml</Filename>
+			<Time d:type="cDeltaString">Wednesday, February 18, 2026 19:10:54</Time>
+			<IntTime d:type="sUInt64">134159118548614991</IntTime>
+		</cFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ADIF_N\ES_LUMADIF_3F_TERMINO.igs</Filename>
+			<Time d:type="cDeltaString">Wednesday, July 22, 2026 15:21:01</Time>
+			<IntTime d:type="sUInt64">134292000617805763</IntTime>
+		</cFileVersionID>
+	</SourceFileVersionID>
+</cBuildTarget>

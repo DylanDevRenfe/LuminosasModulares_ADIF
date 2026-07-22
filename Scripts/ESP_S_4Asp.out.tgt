@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cBuildTarget xmlns:d="http://www.kuju.com/TnT/2003/Delta" d:version="1.0" d:id="1">
+	<ToolFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">luac.exe</Filename>
+			<Time d:type="cDeltaString">Thursday, August 14, 2025 16:56:42</Time>
+			<IntTime d:type="sUInt64">133996570021643152</IntTime>
+		</cFileVersionID>
+	</ToolFileVersionID>
+	<TargetFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">DylanRW\Luminosas\Scripts\ESP_S_4Asp.out</Filename>
+			<Time d:type="cDeltaString">Saturday, February 07, 2026 23:53:18</Time>
+			<IntTime d:type="sUInt64">134149783982860015</IntTime>
+		</cFileVersionID>
+	</TargetFileVersionID>
+	<SourceFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">Scripts\ESP_S_4Asp.lua</Filename>
+			<Time d:type="cDeltaString">Sunday, November 16, 2025 19:15:25</Time>
+			<IntTime d:type="sUInt64">134077905255624636</IntTime>
+		</cFileVersionID>
+	</SourceFileVersionID>
+</cBuildTarget>

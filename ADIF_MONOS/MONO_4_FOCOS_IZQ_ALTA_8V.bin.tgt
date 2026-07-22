@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cBuildTarget xmlns:d="http://www.kuju.com/TnT/2003/Delta" d:version="1.0" d:id="1">
+	<ToolFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">serz.exe</Filename>
+			<Time d:type="cDeltaString">Thursday, August 14, 2025 16:56:42</Time>
+			<IntTime d:type="sUInt64">133996570029646482</IntTime>
+		</cFileVersionID>
+	</ToolFileVersionID>
+	<TargetFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">DylanRW\Luminosas\ADIF_MONOS\MONO_4_FOCOS_IZQ_ALTA_8V.bin</Filename>
+			<Time d:type="cDeltaString">Sunday, February 08, 2026 00:13:20</Time>
+			<IntTime d:type="sUInt64">134149796002869574</IntTime>
+		</cFileVersionID>
+	</TargetFileVersionID>
+	<SourceFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ADIF_MONOS\MONO_4_FOCOS_IZQ_ALTA_8V.xml</Filename>
+			<Time d:type="cDeltaString">Wednesday, June 04, 2025 23:50:59</Time>
+			<IntTime d:type="sUInt64">133935474597826514</IntTime>
+		</cFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ADIF_MONOS\ES_LUMADIF_MONO_ALTO_IZQ.igs</Filename>
+			<Time d:type="cDeltaString">Sunday, April 20, 2025 18:17:04</Time>
+			<IntTime d:type="sUInt64">133896394243470174</IntTime>
+		</cFileVersionID>
+	</SourceFileVersionID>
+</cBuildTarget>

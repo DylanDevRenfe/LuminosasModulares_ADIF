@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cBuildTarget xmlns:d="http://www.kuju.com/TnT/2003/Delta" d:version="1.0" d:id="1">
+	<ToolFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">serz.exe</Filename>
+			<Time d:type="cDeltaString">Thursday, August 14, 2025 16:56:42</Time>
+			<IntTime d:type="sUInt64">133996570029646482</IntTime>
+		</cFileVersionID>
+	</ToolFileVersionID>
+	<TargetFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">DylanRW\Luminosas\ADIF_N\LUMINOSA_REBASE_2_FOCOS_8V.bin</Filename>
+			<Time d:type="cDeltaString">Wednesday, July 22, 2026 15:13:44</Time>
+			<IntTime d:type="sUInt64">134291996249315711</IntTime>
+		</cFileVersionID>
+	</TargetFileVersionID>
+	<SourceFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ADIF_N\LUMINOSA_REBASE_2_FOCOS_8V.xml</Filename>
+			<Time d:type="cDeltaString">Sunday, February 08, 2026 00:03:51</Time>
+			<IntTime d:type="sUInt64">134149790310978537</IntTime>
+		</cFileVersionID>
+		<cFileVersionID>
+			<Filename d:type="cDeltaString">ADIF_N\ES_LUMADIF_2F.igs</Filename>
+			<Time d:type="cDeltaString">Wednesday, July 22, 2026 15:09:33</Time>
+			<IntTime d:type="sUInt64">134291993730182620</IntTime>
+		</cFileVersionID>
+	</SourceFileVersionID>
+</cBuildTarget>
