@@ -10,8 +10,8 @@
 	<TargetFileVersionID>
 		<cFileVersionID>
 			<Filename d:type="cDeltaString">DylanRW\Luminosas\ADIF_N\LUMINOSA_REBASE_5_FOCOS_8V.xml</Filename>
-			<Time d:type="cDeltaString">Wednesday, July 22, 2026 15:13:44</Time>
-			<IntTime d:type="sUInt64">134291996240817193</IntTime>
+			<Time d:type="cDeltaString">Monday, August 10, 2026 17:31:46</Time>
+			<IntTime d:type="sUInt64">134308495065600383</IntTime>
 		</cFileVersionID>
 	</TargetFileVersionID>
 	<SourceFileVersionID>
@@ -22,8 +22,8 @@
 		</cFileVersionID>
 		<cFileVersionID>
 			<Filename d:type="cDeltaString">ADIF_N\ES_LUMADIF_5F.igs</Filename>
-			<Time d:type="cDeltaString">Wednesday, July 22, 2026 15:07:19</Time>
-			<IntTime d:type="sUInt64">134291992390478045</IntTime>
+			<Time d:type="cDeltaString">Monday, August 10, 2026 17:25:29</Time>
+			<IntTime d:type="sUInt64">134308491295453285</IntTime>
 		</cFileVersionID>
 	</SourceFileVersionID>
 </cBuildTarget>

@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Shape Model="">
-	<LOD Level="0" Vertices="6016" Triangles="4314" Strips="634" Ratio="1.394529" Cost_lit="154174" Cost_prelit="82990"/>
+	<LOD Level="0" Vertices="5432" Triangles="4054" Strips="467" Ratio="1.339911" Cost_lit="136715" Cost_prelit="72554"/>
 </Shape>
