@@ -103,7 +103,7 @@
 				<cEntityContainerBlueprint>
 					<TrackTerrainInEditor d:type="bool">0</TrackTerrainInEditor>
 					<Children>
-						<cEntityContainerBlueprint-sChild d:id="20771">
+						<cEntityContainerBlueprint-sChild d:id="177906">
 							<ChildName d:type="cDeltaString">mod_hd_pantalla</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>
@@ -140,7 +140,7 @@
 							</Matrix>
 							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
 						</cEntityContainerBlueprint-sChild>
-						<cEntityContainerBlueprint-sChild d:id="20797">
+						<cEntityContainerBlueprint-sChild d:id="177945">
 							<ChildName d:type="cDeltaString">mod_hd_pajarita</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>
@@ -177,7 +177,7 @@
 							</Matrix>
 							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
 						</cEntityContainerBlueprint-sChild>
-						<cEntityContainerBlueprint-sChild d:id="20823">
+						<cEntityContainerBlueprint-sChild d:id="177989">
 							<ChildName d:type="cDeltaString">mod_hd_permisiva</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>

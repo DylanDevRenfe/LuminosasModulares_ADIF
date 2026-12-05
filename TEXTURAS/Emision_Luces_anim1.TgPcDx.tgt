@@ -10,15 +10,15 @@
 	<TargetFileVersionID>
 		<cFileVersionID>
 			<Filename d:type="cDeltaString">DylanRW\Luminosas\TEXTURAS\Emision_Luces_anim1.TgPcDx</Filename>
-			<Time d:type="cDeltaString">Wednesday, July 22, 2026 14:50:05</Time>
-			<IntTime d:type="sUInt64">134291982052731636</IntTime>
+			<Time d:type="cDeltaString">Saturday, December 05, 2026 18:25:30</Time>
+			<IntTime d:type="sUInt64">134409651304578561</IntTime>
 		</cFileVersionID>
 	</TargetFileVersionID>
 	<SourceFileVersionID>
 		<cFileVersionID>
 			<Filename d:type="cDeltaString">TEXTURAS\Emision_Luces_anim1.dds</Filename>
-			<Time d:type="cDeltaString">Saturday, January 31, 2026 18:51:30</Time>
-			<IntTime d:type="sUInt64">134143554906832385</IntTime>
+			<Time d:type="cDeltaString">Saturday, December 05, 2026 16:09:33</Time>
+			<IntTime d:type="sUInt64">134409569732096827</IntTime>
 		</cFileVersionID>
 	</SourceFileVersionID>
 </cBuildTarget>
