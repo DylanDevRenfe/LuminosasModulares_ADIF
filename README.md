@@ -3,3 +3,18 @@
 - Dylan: Exportación y adaptación a TS
 - BCN06: Scripts
 - JorgeNB96: Cesión de malla y texturas
+### Instalación
+1. Descargar versión más reciente (`master`) desde Code / Download ZIP o [pulsando aquí](https://github.com/DylanDevRenfe/LuminosasModulares_ADIF/archive/refs/heads/master.zip).
+2. Instalar las siguientes carpetas contenedoras en Luminosas/ del provider DylanRW (../Railworks/Assets/DylanRW/Luminosas/)
+    - TEXTURAS
+    - Scripts
+    - ADIF_N
+    - ADIF_MONOS
+    - ADIF_Modulares
+> [!WARNING]
+> Instalar las carpetas mencionadas en la carpeta correspondiente, sino podrían producirse errores o hacer que el juego no lea bien el contenido.
+
+> [!WARNING]
+> - No es necesario instalar los siguientes archivos:
+>     - README.md
+>     - .gitignore
