@@ -96,14 +96,14 @@
 			</_signal>
 			<_script>
 				<cScriptComponentBlueprint>
-					<Name d:type="cDeltaString">DylanRW\Luminosas\Scripts\ESP_S_3Asp</Name>
+					<Name d:type="cDeltaString">DylanRW\Luminosas\Scripts\ESP_S_2RAsp</Name>
 				</cScriptComponentBlueprint>
 			</_script>
 			<_container>
 				<cEntityContainerBlueprint>
 					<TrackTerrainInEditor d:type="bool">0</TrackTerrainInEditor>
 					<Children>
-						<cEntityContainerBlueprint-sChild d:id="203137">
+						<cEntityContainerBlueprint-sChild d:id="10158">
 							<ChildName d:type="cDeltaString">mod_hd_pantalla</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>
@@ -140,7 +140,7 @@
 							</Matrix>
 							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
 						</cEntityContainerBlueprint-sChild>
-						<cEntityContainerBlueprint-sChild d:id="203163">
+						<cEntityContainerBlueprint-sChild d:id="10184">
 							<ChildName d:type="cDeltaString">mod_hd_pajarita</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>
