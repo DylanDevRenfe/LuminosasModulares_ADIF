@@ -103,7 +103,7 @@
 				<cEntityContainerBlueprint>
 					<TrackTerrainInEditor d:type="bool">0</TrackTerrainInEditor>
 					<Children>
-						<cEntityContainerBlueprint-sChild d:id="179492">
+						<cEntityContainerBlueprint-sChild d:id="24120">
 							<ChildName d:type="cDeltaString">mod_hd_pantalla</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>
@@ -133,43 +133,6 @@
 										<e d:type="sFloat32">0</e>
 										<e d:type="sFloat32">0</e>
 										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">1</e>
-									</Element>
-								</cHcRMatrix4x4>
-							</Matrix>
-							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
-						</cEntityContainerBlueprint-sChild>
-						<cEntityContainerBlueprint-sChild d:id="179596">
-							<ChildName d:type="cDeltaString">mod_hd_pajarita</ChildName>
-							<BlueprintID>
-								<iBlueprintLibrary-cAbsoluteBlueprintID>
-									<BlueprintSetID>
-										<iBlueprintLibrary-cBlueprintSetID>
-											<Provider d:type="cDeltaString">GRUPO_STR</Provider>
-											<Product d:type="cDeltaString">Renfe</Product>
-										</iBlueprintLibrary-cBlueprintSetID>
-									</BlueprintSetID>
-									<BlueprintID d:type="cDeltaString">RailNetwork\Signals\RENFE_Pajarita\Pajarita.xml</BlueprintID>
-								</iBlueprintLibrary-cAbsoluteBlueprintID>
-							</BlueprintID>
-							<Matrix>
-								<cHcRMatrix4x4>
-									<Element>
-										<e d:type="sFloat32">1</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">1</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">1</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">0</e>
-										<e d:type="sFloat32">-0.8</e>
 										<e d:type="sFloat32">0</e>
 										<e d:type="sFloat32">1</e>
 									</Element>
