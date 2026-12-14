@@ -3,6 +3,12 @@
 - Dylan: Exportación y adaptación a TS
 - BCN06: Scripts
 - JorgeNB96: Cesión de malla y texturas
+
+> [!TIP]
+> No están hechas aún las siguientes versiones
+>   - variante: Sin mástil (_SM)
+>   - variante: Sin visera (_SV)
+
 ### Instalación
 1. Descargar versión más reciente (`master`) desde Code / Download ZIP o [pulsando aquí](https://github.com/DylanDevRenfe/LuminosasModulares_ADIF/archive/refs/heads/master.zip).
 2. Instalar las siguientes carpetas contenedoras en Luminosas/ del provider DylanRW (../Railworks/Assets/DylanRW/Luminosas/)
