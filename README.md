@@ -1,4 +1,6 @@
 # Luminosas modulares de ADIF
+<img width="1144" height="801" alt="image" src="https://github.com/user-attachments/assets/7c68efd5-5a7f-4628-98a1-dc35330bccf1" />
+
 ### Autoría
 - Dylan: Exportación y adaptación a TS
 - BCN06: Scripts
