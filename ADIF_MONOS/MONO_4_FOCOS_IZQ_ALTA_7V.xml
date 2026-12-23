@@ -7,7 +7,7 @@
 				<iBrowseableBlueprint-cBrowseInformation>
 					<DisplayName>
 						<Localisation-cUserLocalisedString>
-							<English d:type="cDeltaString"></English>
+							<English d:type="cDeltaString">ES_ADIF_AV_MONO_7V_IZQ_ALTA</English>
 							<French d:type="cDeltaString"></French>
 							<Italian d:type="cDeltaString"></Italian>
 							<German d:type="cDeltaString"></German>
@@ -102,7 +102,82 @@
 			<_container>
 				<cEntityContainerBlueprint>
 					<TrackTerrainInEditor d:type="bool">0</TrackTerrainInEditor>
-					<Children />
+					<Children>
+						<cEntityContainerBlueprint-sChild d:id="233589">
+							<ChildName d:type="cDeltaString">mod_hd_pantalla</ChildName>
+							<BlueprintID>
+								<iBlueprintLibrary-cAbsoluteBlueprintID>
+									<BlueprintSetID>
+										<iBlueprintLibrary-cBlueprintSetID>
+											<Provider d:type="cDeltaString">GRUPO_STR</Provider>
+											<Product d:type="cDeltaString">Renfe</Product>
+										</iBlueprintLibrary-cBlueprintSetID>
+									</BlueprintSetID>
+									<BlueprintID d:type="cDeltaString">RailNetwork\Signals\RENFE_Alfanumericas\Alfanumerica_Mono.xml</BlueprintID>
+								</iBlueprintLibrary-cAbsoluteBlueprintID>
+							</BlueprintID>
+							<Matrix>
+								<cHcRMatrix4x4>
+									<Element>
+										<e d:type="sFloat32">1</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">1</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">1</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">-0.35</e>
+										<e d:type="sFloat32">-2.8</e>
+										<e d:type="sFloat32">1</e>
+									</Element>
+								</cHcRMatrix4x4>
+							</Matrix>
+							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
+						</cEntityContainerBlueprint-sChild>
+						<cEntityContainerBlueprint-sChild d:id="233615">
+							<ChildName d:type="cDeltaString">mod_hd_pajarita</ChildName>
+							<BlueprintID>
+								<iBlueprintLibrary-cAbsoluteBlueprintID>
+									<BlueprintSetID>
+										<iBlueprintLibrary-cBlueprintSetID>
+											<Provider d:type="cDeltaString">GRUPO_STR</Provider>
+											<Product d:type="cDeltaString">Renfe</Product>
+										</iBlueprintLibrary-cBlueprintSetID>
+									</BlueprintSetID>
+									<BlueprintID d:type="cDeltaString">RailNetwork\Signals\RENFE_Pajarita\Pajarita_Mono.xml</BlueprintID>
+								</iBlueprintLibrary-cAbsoluteBlueprintID>
+							</BlueprintID>
+							<Matrix>
+								<cHcRMatrix4x4>
+									<Element>
+										<e d:type="sFloat32">1</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">1</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">1</e>
+										<e d:type="sFloat32">0</e>
+										<e d:type="sFloat32">0.017</e>
+										<e d:type="sFloat32">-0.739</e>
+										<e d:type="sFloat32">-0.035</e>
+										<e d:type="sFloat32">1</e>
+									</Element>
+								</cHcRMatrix4x4>
+							</Matrix>
+							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
+						</cEntityContainerBlueprint-sChild>
+					</Children>
 				</cEntityContainerBlueprint>
 			</_container>
 		</cSignalBlueprint>

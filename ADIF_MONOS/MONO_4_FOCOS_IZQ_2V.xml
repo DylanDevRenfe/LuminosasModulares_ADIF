@@ -7,7 +7,7 @@
 				<iBrowseableBlueprint-cBrowseInformation>
 					<DisplayName>
 						<Localisation-cUserLocalisedString>
-							<English d:type="cDeltaString"></English>
+							<English d:type="cDeltaString">ES_ADIF_AV_MONO_2V_IZQ</English>
 							<French d:type="cDeltaString"></French>
 							<Italian d:type="cDeltaString"></Italian>
 							<German d:type="cDeltaString"></German>
@@ -103,7 +103,7 @@
 				<cEntityContainerBlueprint>
 					<TrackTerrainInEditor d:type="bool">0</TrackTerrainInEditor>
 					<Children>
-						<cEntityContainerBlueprint-sChild d:id="75586">
+						<cEntityContainerBlueprint-sChild d:id="157201">
 							<ChildName d:type="cDeltaString">mod_hd_pantalla</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>
@@ -140,7 +140,7 @@
 							</Matrix>
 							<ParentNodeName d:type="cDeltaString"></ParentNodeName>
 						</cEntityContainerBlueprint-sChild>
-						<cEntityContainerBlueprint-sChild d:id="75612">
+						<cEntityContainerBlueprint-sChild d:id="157227">
 							<ChildName d:type="cDeltaString">mod_hd_pajarita</ChildName>
 							<BlueprintID>
 								<iBlueprintLibrary-cAbsoluteBlueprintID>

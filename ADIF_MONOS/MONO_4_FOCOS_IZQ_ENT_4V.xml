@@ -7,7 +7,7 @@
 				<iBrowseableBlueprint-cBrowseInformation>
 					<DisplayName>
 						<Localisation-cUserLocalisedString>
-							<English d:type="cDeltaString"></English>
+							<English d:type="cDeltaString">ES_ADIF_AV_MONO_4V_IZQ_ENT</English>
 							<French d:type="cDeltaString"></French>
 							<Italian d:type="cDeltaString"></Italian>
 							<German d:type="cDeltaString"></German>

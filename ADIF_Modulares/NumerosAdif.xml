@@ -4,91 +4,91 @@
 		<cNamedTextureSetBlueprint xmlns:d="http://www.kuju.com/TnT/2003/Delta" d:version="1.0">
 			<Name d:type="cDeltaString">Numeracion</Name>
 			<TextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13031">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130558">
 					<TextureName d:type="cDeltaString">0</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_0</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13034">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130561">
 					<TextureName d:type="cDeltaString">1</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_1</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13037">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130564">
 					<TextureName d:type="cDeltaString">2</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_2</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13040">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130567">
 					<TextureName d:type="cDeltaString">3</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_3</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13043">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130570">
 					<TextureName d:type="cDeltaString">4</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_4</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13046">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130573">
 					<TextureName d:type="cDeltaString">5</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_5</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13049">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130576">
 					<TextureName d:type="cDeltaString">6</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_6</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13052">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130579">
 					<TextureName d:type="cDeltaString">7</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_7</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13055">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130582">
 					<TextureName d:type="cDeltaString">8</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_8</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13058">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130585">
 					<TextureName d:type="cDeltaString">9</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_9</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13061">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130588">
 					<TextureName d:type="cDeltaString">A</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_A</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13064">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130591">
 					<TextureName d:type="cDeltaString">S</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_S</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13067">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130594">
 					<TextureName d:type="cDeltaString">/</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_barra</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13070">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130597">
 					<TextureName d:type="cDeltaString">E</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_E</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13073">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130600">
 					<TextureName d:type="cDeltaString">M</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_M</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13076">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130603">
 					<TextureName d:type="cDeltaString">V</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_V</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13079">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130606">
 					<TextureName d:type="cDeltaString">'</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_apostrofo</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13082">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130609">
 					<TextureName d:type="cDeltaString">P</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_P</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13085">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130612">
 					<TextureName d:type="cDeltaString">R</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_R</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13088">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130615">
 					<TextureName d:type="cDeltaString">I</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_I</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13091">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130618">
 					<TextureName d:type="cDeltaString">T</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_T</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
-				<cNamedTextureSetBlueprint-sTextureEntry d:id="13094">
+				<cNamedTextureSetBlueprint-sTextureEntry d:id="130621">
 					<TextureName d:type="cDeltaString">-</TextureName>
 					<TextureID d:type="cDeltaString">DylanRW\Luminosas\ADIF_Modulares\Numeros\[00]primarynumber_guion</TextureID>
 				</cNamedTextureSetBlueprint-sTextureEntry>
