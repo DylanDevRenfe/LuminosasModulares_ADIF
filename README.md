@@ -6,8 +6,6 @@
 - BCN06: Scripts
 - JorgeNB96: Cesión de malla y texturas
 
-Fecha estimada de publicación v1: 23/12/2026
-
 > [!TIP]
 > No están hechas aún las siguientes versiones
 >   - variante: Sin mástil (_SM)
